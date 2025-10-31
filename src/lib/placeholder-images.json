@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-floral",
+      "description": "A beautiful arrangement of pink flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1587421976536-c2de1cac8bb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGluayUyMGZsb3dlcnN8ZW58MHx8fHwxNzYxOTIxMTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pink flowers"
+    }
+  ]
+}
